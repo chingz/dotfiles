@@ -1,0 +1,24 @@
+[[plugin.deps]]
+use = "Tyarel8/video-ffmpeg"
+rev = "fe26a18"
+hash = "17de69d802bf82a04719a7f18d0e65f3"
+
+[[plugin.deps]]
+use = "Ape/mediainfo"
+rev = "c69314e"
+hash = "edbf9c7a6a69c8c09b53f860fd887f5c"
+
+[[plugin.deps]]
+use = "lpanebr/yazi-plugins:first-non-directory"
+rev = "4e0fc1b"
+hash = "fd1278a691ac6ebf949c73e58d9851b"
+
+[[flavor.deps]]
+use = "yazi-rs/flavors:catppuccin-mocha"
+rev = "d504f70"
+hash = "228f8191fd4f8dbfcf70f9f87073718e"
+
+[[flavor.deps]]
+use = "tkapias/moonfly"
+rev = "395c686"
+hash = "f1c75db953010661073c665c237c5722"

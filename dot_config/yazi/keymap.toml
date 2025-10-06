@@ -1,0 +1,5 @@
+[[mgr.prepend_keymap]]
+on   = [ "g", "f" ]
+run  = "plugin first-non-directory" 
+desc = "Jumps to the first file"
+
